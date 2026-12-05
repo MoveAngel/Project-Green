@@ -1,0 +1,183 @@
+{
+  "districtCount": 40,
+  "totalAreaKm2": 2992.26,
+  "averageAreaKm2": 74.8065,
+  "medianRank": 20.5,
+  "largest": {
+    "kode": "32.01.09",
+    "slug": "sukamakmur",
+    "nama": "Sukamakmur",
+    "luasKm2": 182.08,
+    "zona": "Timur",
+    "rank": 1
+  },
+  "smallest": {
+    "kode": "32.01.29",
+    "slug": "ciomas",
+    "nama": "Ciomas",
+    "luasKm2": 17.96,
+    "zona": "Selatan",
+    "rank": 40
+  },
+  "top10ByArea": [
+    {
+      "kode": "32.01.09",
+      "slug": "sukamakmur",
+      "nama": "Sukamakmur",
+      "luasKm2": 182.08,
+      "zona": "Timur",
+      "rank": 1
+    },
+    {
+      "kode": "32.01.22",
+      "slug": "cigudeg",
+      "nama": "Cigudeg",
+      "luasKm2": 179.16,
+      "zona": "Barat",
+      "rank": 2
+    },
+    {
+      "kode": "32.01.35",
+      "slug": "sukajaya",
+      "nama": "Sukajaya",
+      "luasKm2": 166.22,
+      "zona": "Barat",
+      "rank": 3
+    },
+    {
+      "kode": "32.01.21",
+      "slug": "nanggung",
+      "nama": "Nanggung",
+      "luasKm2": 158.14,
+      "zona": "Barat",
+      "rank": 4
+    },
+    {
+      "kode": "32.01.36",
+      "slug": "tanjungsari",
+      "nama": "Tanjungsari",
+      "luasKm2": 147.36,
+      "zona": "Timur",
+      "rank": 5
+    },
+    {
+      "kode": "32.01.18",
+      "slug": "rumpin",
+      "nama": "Rumpin",
+      "luasKm2": 139.09,
+      "zona": "Barat",
+      "rank": 6
+    },
+    {
+      "kode": "32.01.19",
+      "slug": "jasinga",
+      "nama": "Jasinga",
+      "luasKm2": 137.51,
+      "zona": "Barat",
+      "rank": 7
+    },
+    {
+      "kode": "32.01.06",
+      "slug": "jonggol",
+      "nama": "Jonggol",
+      "luasKm2": 135.42,
+      "zona": "Timur",
+      "rank": 8
+    },
+    {
+      "kode": "32.01.17",
+      "slug": "pamijahan",
+      "nama": "Pamijahan",
+      "luasKm2": 125.17,
+      "zona": "Barat",
+      "rank": 9
+    },
+    {
+      "kode": "32.01.32",
+      "slug": "klapanunggal",
+      "nama": "Klapanunggal",
+      "luasKm2": 95.89,
+      "zona": "Timur",
+      "rank": 10
+    }
+  ],
+  "bottom5ByArea": [
+    {
+      "kode": "32.01.10",
+      "slug": "parung",
+      "nama": "Parung",
+      "luasKm2": 27.74,
+      "zona": "Utara",
+      "rank": 36
+    },
+    {
+      "kode": "32.01.13",
+      "slug": "bojong-gede",
+      "nama": "Bojong Gede",
+      "luasKm2": 27.48,
+      "zona": "Utara",
+      "rank": 37
+    },
+    {
+      "kode": "32.01.30",
+      "slug": "dramaga",
+      "nama": "Dramaga",
+      "luasKm2": 25.49,
+      "zona": "Barat",
+      "rank": 38
+    },
+    {
+      "kode": "32.01.34",
+      "slug": "ranca-bungur",
+      "nama": "Ranca Bungur",
+      "luasKm2": 23.19,
+      "zona": "Utara",
+      "rank": 39
+    },
+    {
+      "kode": "32.01.29",
+      "slug": "ciomas",
+      "nama": "Ciomas",
+      "luasKm2": 17.96,
+      "zona": "Selatan",
+      "rank": 40
+    }
+  ],
+  "zoneBreakdown": [
+    {
+      "zona": "Tengah",
+      "label": "Bogor Tengah",
+      "districtCount": 5,
+      "totalAreaKm2": 312.41,
+      "sharePercent": 10.44
+    },
+    {
+      "zona": "Utara",
+      "label": "Bogor Utara",
+      "districtCount": 7,
+      "totalAreaKm2": 231.79,
+      "sharePercent": 7.75
+    },
+    {
+      "zona": "Selatan",
+      "label": "Bogor Selatan",
+      "districtCount": 8,
+      "totalAreaKm2": 411.3,
+      "sharePercent": 13.75
+    },
+    {
+      "zona": "Timur",
+      "label": "Bogor Timur",
+      "districtCount": 6,
+      "totalAreaKm2": 715.77,
+      "sharePercent": 23.92
+    },
+    {
+      "zona": "Barat",
+      "label": "Bogor Barat",
+      "districtCount": 14,
+      "totalAreaKm2": 1320.99,
+      "sharePercent": 44.15
+    }
+  ]
+}

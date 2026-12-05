@@ -1,0 +1,362 @@
+[
+  {
+    "type": "Feature",
+    "id": "fallback-lm-pakansari",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.8336,
+        -6.4949
+      ]
+    },
+    "properties": {
+      "id": "fallback-lm-pakansari",
+      "name": "Stadion Pakansari",
+      "category": "stadium-civic",
+      "subcategory": "Stadion",
+      "area": "cibinong",
+      "source": "local-fallback",
+      "address": "Kecamatan Cibinong, Kabupaten Bogor",
+      "tags": {
+        "district": "Cibinong",
+        "zona": "Tengah"
+      }
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "fallback-lm-sentul-city",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.8548,
+        -6.5644
+      ]
+    },
+    "properties": {
+      "id": "fallback-lm-sentul-city",
+      "name": "Kawasan Sentul City & Sirkuit Sentul",
+      "category": "urban-resort",
+      "subcategory": "Sentul City",
+      "area": "sentul",
+      "source": "local-fallback",
+      "address": "Kecamatan Babakan Madang, Kabupaten Bogor",
+      "tags": {
+        "district": "Babakan Madang",
+        "zona": "Tengah"
+      }
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "fallback-lm-puncak-gunung-mas",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.9565,
+        -6.7014
+      ]
+    },
+    "properties": {
+      "id": "fallback-lm-puncak-gunung-mas",
+      "name": "Kawasan Wisata Puncak & Agrowisata Gunung Mas",
+      "category": "tourism-nature",
+      "subcategory": "Puncak",
+      "area": "puncak",
+      "source": "local-fallback",
+      "address": "Kecamatan Cisarua, Kabupaten Bogor",
+      "tags": {
+        "district": "Cisarua",
+        "zona": "Selatan"
+      }
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "fallback-lm-taman-safari",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.9504,
+        -6.7153
+      ]
+    },
+    "properties": {
+      "id": "fallback-lm-taman-safari",
+      "name": "Taman Safari Indonesia Bogor",
+      "category": "conservation",
+      "subcategory": "Konservasi",
+      "area": "puncak",
+      "source": "local-fallback",
+      "address": "Kecamatan Cisarua, Kabupaten Bogor",
+      "tags": {
+        "district": "Cisarua",
+        "zona": "Selatan"
+      }
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "fallback-lm-masjid-baitul-faizin",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.8295,
+        -6.4805
+      ]
+    },
+    "properties": {
+      "id": "fallback-lm-masjid-baitul-faizin",
+      "name": "Masjid Agung Baitul Faizin & Kompleks Pemkab Bogor",
+      "category": "heritage-culture",
+      "subcategory": "Pemerintahan",
+      "area": "cibinong",
+      "source": "local-fallback",
+      "address": "Kecamatan Cibinong, Kabupaten Bogor",
+      "tags": {
+        "district": "Cibinong",
+        "zona": "Tengah"
+      }
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "fallback-lm-situ-cikaret",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.8473,
+        -6.4694
+      ]
+    },
+    "properties": {
+      "id": "fallback-lm-situ-cikaret",
+      "name": "Situ Cikaret",
+      "category": "tourism-nature",
+      "subcategory": "Situ",
+      "area": "cibinong",
+      "source": "local-fallback",
+      "address": "Kecamatan Cibinong, Kabupaten Bogor",
+      "tags": {
+        "district": "Cibinong",
+        "zona": "Tengah"
+      }
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "fallback-lm-gunung-pancar",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.9016,
+        -6.5809
+      ]
+    },
+    "properties": {
+      "id": "fallback-lm-gunung-pancar",
+      "name": "Taman Wisata Alam Gunung Pancar",
+      "category": "tourism-nature",
+      "subcategory": "Hutan Pinus",
+      "area": "sentul",
+      "source": "local-fallback",
+      "address": "Kecamatan Babakan Madang, Kabupaten Bogor",
+      "tags": {
+        "district": "Babakan Madang",
+        "zona": "Tengah"
+      }
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "fallback-lm-ipb-dramaga",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.7263,
+        -6.5594
+      ]
+    },
+    "properties": {
+      "id": "fallback-lm-ipb-dramaga",
+      "name": "Kampus IPB University Dramaga",
+      "category": "education",
+      "subcategory": "Universitas",
+      "area": "other",
+      "source": "local-fallback",
+      "address": "Kecamatan Dramaga, Kabupaten Bogor",
+      "tags": {
+        "district": "Dramaga",
+        "zona": "Barat"
+      }
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "fallback-lm-mekarsari",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.9852,
+        -6.4125
+      ]
+    },
+    "properties": {
+      "id": "fallback-lm-mekarsari",
+      "name": "Taman Buah Mekarsari",
+      "category": "tourism-nature",
+      "subcategory": "Agrowisata",
+      "area": "other",
+      "source": "local-fallback",
+      "address": "Kecamatan Cileungsi, Kabupaten Bogor",
+      "tags": {
+        "district": "Cileungsi",
+        "zona": "Timur"
+      }
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "fallback-lm-kawah-ratu-tnghs",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.6788,
+        -6.6979
+      ]
+    },
+    "properties": {
+      "id": "fallback-lm-kawah-ratu-tnghs",
+      "name": "Gerbang TNGHS & Wisata Gunung Bunder",
+      "category": "conservation",
+      "subcategory": "TNGHS",
+      "area": "other",
+      "source": "local-fallback",
+      "address": "Kecamatan Pamijahan, Kabupaten Bogor",
+      "tags": {
+        "district": "Pamijahan",
+        "zona": "Barat"
+      }
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "fallback-lm-puncak-dua-sukamakmur",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        107.0014,
+        -6.6425
+      ]
+    },
+    "properties": {
+      "id": "fallback-lm-puncak-dua-sukamakmur",
+      "name": "Jalur Wisata Puncak Dua & Curug Ciherang",
+      "category": "tourism-nature",
+      "subcategory": "Puncak Dua",
+      "area": "other",
+      "source": "local-fallback",
+      "address": "Kecamatan Sukamakmur, Kabupaten Bogor",
+      "tags": {
+        "district": "Sukamakmur",
+        "zona": "Timur"
+      }
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "fallback-lm-penangkaran-rusa-jonggol",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        107.0604,
+        -6.4622
+      ]
+    },
+    "properties": {
+      "id": "fallback-lm-penangkaran-rusa-jonggol",
+      "name": "Alun-alun Jonggol & Penangkaran Rusa Cariu-Jonggol",
+      "category": "conservation",
+      "subcategory": "Bogor Timur",
+      "area": "other",
+      "source": "local-fallback",
+      "address": "Kecamatan Jonggol, Kabupaten Bogor",
+      "tags": {
+        "district": "Jonggol",
+        "zona": "Timur"
+      }
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "fallback-lm-pura-jagatkartta",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.7377,
+        -6.6701
+      ]
+    },
+    "properties": {
+      "id": "fallback-lm-pura-jagatkartta",
+      "name": "Pura Parahyangan Agung Jagatkartta",
+      "category": "heritage-culture",
+      "subcategory": "Budaya",
+      "area": "other",
+      "source": "local-fallback",
+      "address": "Kecamatan Tamansari, Kabupaten Bogor",
+      "tags": {
+        "district": "Tamansari",
+        "zona": "Selatan"
+      }
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "fallback-lm-rsud-leuwiliang",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.6316,
+        -6.5712
+      ]
+    },
+    "properties": {
+      "id": "fallback-lm-rsud-leuwiliang",
+      "name": "RSUD Leuwiliang & Pasar Induk Bogor Barat",
+      "category": "health-public",
+      "subcategory": "RSUD",
+      "area": "other",
+      "source": "local-fallback",
+      "address": "Kecamatan Leuwiliang, Kabupaten Bogor",
+      "tags": {
+        "district": "Leuwiliang",
+        "zona": "Barat"
+      }
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "fallback-lm-gunung-kapur-ciampea",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.6939,
+        -6.5579
+      ]
+    },
+    "properties": {
+      "id": "fallback-lm-gunung-kapur-ciampea",
+      "name": "Tebing Karst Gunung Kapur Ciampea",
+      "category": "tourism-nature",
+      "subcategory": "Panjat Tebing",
+      "area": "other",
+      "source": "local-fallback",
+      "address": "Kecamatan Ciampea, Kabupaten Bogor",
+      "tags": {
+        "district": "Ciampea",
+        "zona": "Barat"
+      }
+    }
+  }
+]

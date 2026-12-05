@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; min-height: 100dvh; }
+  h1, h2, h3, h4 { font-weight: 400; margin: 0; }
+  p { margin: 0; }
+  button { font: inherit; color: inherit; }
+  input, select, textarea { font: inherit; }
+  img { max-width: 100%; }
+  ::placeholder { color: rgb(var(--ink-3)); opacity: 1; }
+  input[type='search']::-webkit-search-cancel-button,
+  input[type='search']::-webkit-search-decoration { -webkit-appearance: none; appearance: none; display: none; }
+  ::selection { background: rgb(var(--accent-tint)); color: rgb(var(--ink-1)); }
+  /* Plex weight 600 is "rare emphasis" only; strong/b never render heavier than 600 */
+  b, strong { font-weight: 600; }
+  /* landscape phone: nav 56px (§13) */
+  @media (max-height: 480px) and (orientation: landscape) {
+    :root { --nav-h: 56px; }
+  }
+}
+
+@layer components {
+  /* Button press feedback: the one allowed scale (§11 Buttons) */
+  .press { transition-property: transform, background-color, border-color, color, opacity; transition-duration: var(--dur-fast); transition-timing-function: var(--ease); }
+  .press:active:not(:disabled) { transform: scale(0.98); }
+
+  /* Touch targets ≥ 44px on coarse pointers (§12 Hit targets) */
+  @media (pointer: coarse) {
+    .tap { min-height: 44px; min-width: 44px; }
+    .tap-h { min-height: 44px; }
+  }
+
+  /* Viewport app shell for /peta (§7) */
+  .h-map { height: calc(100dvh - var(--nav-h)); }
+  .top-nav-offset { top: var(--nav-h); }
+  .scroll-mt-nav { scroll-margin-top: calc(var(--nav-h) + 24px); }
+
+  /* Home hero block (§6.1): fills the first screen, capped at 760px */
+  .hero-min { min-height: min(calc(100dvh - var(--nav-h)), 760px); }
+
+  /* Static graticule while the map loads (§11): hairlines every 80px, no motion */
+  .graticule {
+    background-color: rgb(var(--sunken));
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M80 0V80M0 80H80' fill='none' stroke='%231F1B16' stroke-opacity='0.10' stroke-width='1'/%3E%3C/svg%3E");
+    background-size: 80px 80px;
+  }
+
+  /* Entrance: one fade + 8px rise, once per navigation (§12) */
+  .enter { animation: enter-rise var(--dur-sheet) var(--ease) both; }
+  .enter-fade { animation: enter-fade var(--dur-pop) var(--ease) both; }
+
+  /* Determinate progress track fill (§11): transform only */
+  .progress-fill { transform-origin: left center; transition: transform var(--dur-pop) var(--ease); }
+
+  /* Bars that grow from the left on first mount (§9.3 BenchmarkBar) */
+  .bar-grow { transform-origin: left center; animation: bar-grow var(--dur-sheet) var(--ease) both; }
+
+  /* Map sidebar internal list cap (§7.2: max-h 40% of sidebar) */
+  .sidebar-list { max-height: 40%; min-height: 144px; }
+
+  /* Mobile bottom sheet heights (§7.6) */
+  .sheet-full { height: calc(100dvh - var(--nav-h) - 12px); }
+
+  /* Weather/legend stagger keeps labels from colliding on a second line */
+  .zone-label-row { min-height: 16px; }
+
+  /* Inspector sticky name bar height */
+  .sticky-bar { height: 48px; }
+
+  /* Mini-map functional dimming on the tile pane only (§9.3) */
+  .minimap .leaflet-tile-pane { filter: brightness(0.55); }
+
+  /* Plate index thumbnails: 120×90 (4:3) (§6.2) */
+  .aspect-thumb { aspect-ratio: 4 / 3; }
+
+  /* Toast regions (§11) */
+  .toast-region-page { bottom: 16px; left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100vw - 32px); }
+  .toast-region-map { bottom: 96px; left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100vw - 32px); }
+  @media (min-width: 1024px) {
+    .toast-region-page { left: 32px; transform: none; }
+    .toast-region-map { left: 352px; bottom: 128px; transform: none; }
+  }
+
+  /* Forced colours: keep hairlines and selection visible */
+  @media (forced-colors: active) {
+    .fc-border { border: 1px solid CanvasText !important; }
+  }
+}
+
+@keyframes enter-rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes enter-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes bar-grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}

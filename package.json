@@ -1,0 +1,34 @@
+{
+  "name": "gis-web-kabupaten-bogor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebGIS Kabupaten Bogor — TypeScript Monorepo (Shared Domain Models, Geospatial REST API & Frontend SPA)",
+  "workspaces": [
+    "dev/shared",
+    "dev/backend"
+  ],
+  "scripts": {
+    "build:shared": "npm run build --workspace=@gis-bogor/shared",
+    "extract:data": "npm run extract:data --workspace=@gis-bogor/backend",
+    "dev:backend": "npm run dev --workspace=@gis-bogor/backend",
+    "build:backend": "npm run build --workspace=@gis-bogor/backend",
+    "test:backend": "npm run test --workspace=@gis-bogor/backend",
+    "dev:frontend": "npm --prefix dev/frontend run dev",
+    "build:frontend": "npm --prefix dev/frontend run build",
+    "lint:frontend": "npm --prefix dev/frontend run lint",
+    "typecheck": "npm run typecheck --workspace=@gis-bogor/shared && npm run typecheck --workspace=@gis-bogor/backend && (test ! -d dev/frontend || npm --prefix dev/frontend run typecheck)",
+    "typecheck:api": "tsc --noEmit -p prod/tsconfig.api.json",
+    "sync:prod": "bash ./scripts/sync-prod.sh",
+    "build:prod": "bash ./scripts/sync-prod.sh && npm --prefix prod run build",
+    "deploy:prod": "bash ./scripts/deploy-vercel.sh --prod",
+    "deploy:dry": "bash ./scripts/deploy-vercel.sh --dry-run",
+    "deploy:vercel": "bash ./scripts/deploy-vercel.sh",
+    "deploy:vercel:prod": "bash ./scripts/deploy-vercel.sh --prod"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

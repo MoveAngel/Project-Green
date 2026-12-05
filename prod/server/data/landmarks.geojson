@@ -1,0 +1,454 @@
+{
+  "type": "FeatureCollection",
+  "bbox": [
+    106.6316,
+    -6.7153,
+    107.0604,
+    -6.4125
+  ],
+  "features": [
+    {
+      "type": "Feature",
+      "id": "lm-pakansari",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8336,
+          -6.4949
+        ]
+      },
+      "properties": {
+        "id": "lm-pakansari",
+        "slug": "stadion-pakansari",
+        "name": "Stadion Pakansari",
+        "category": "stadium-civic",
+        "districtKode": "32.01.01",
+        "districtSlug": "cibinong",
+        "districtName": "Cibinong",
+        "zona": "Tengah",
+        "featured": true,
+        "imageUrl": "/images/pakansari.jpg",
+        "elevationApproxM": 138,
+        "description": "Stadion olahraga bertaraf internasional dan ruang publik utama di jantung pusat pemerintahan Cibinong, Kabupaten Bogor.",
+        "tags": [
+          "Stadion",
+          "Olahraga",
+          "Ikon Cibinong",
+          "Ruang Publik"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lm-sentul-city",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8548,
+          -6.5644
+        ]
+      },
+      "properties": {
+        "id": "lm-sentul-city",
+        "slug": "kawasan-sentul-city-sirkuit-sentul",
+        "name": "Kawasan Sentul City & Sirkuit Sentul",
+        "category": "urban-resort",
+        "districtKode": "32.01.05",
+        "districtSlug": "babakan-madang",
+        "districtName": "Babakan Madang",
+        "zona": "Tengah",
+        "featured": true,
+        "imageUrl": "/images/sentul.jpg",
+        "elevationApproxM": 285,
+        "description": "Kawasan kota mandiri terpadu di perbukitan Babakan Madang yang memiliki Sirkuit Internasional Sentul, taman rekreasi, dan akses wisata Gunung Pancar.",
+        "tags": [
+          "Sentul City",
+          "Sirkuit Internasional",
+          "Kota Mandiri",
+          "Wisata"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lm-puncak-gunung-mas",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9565,
+          -6.7014
+        ]
+      },
+      "properties": {
+        "id": "lm-puncak-gunung-mas",
+        "slug": "kawasan-wisata-puncak-agrowisata-gunung-mas",
+        "name": "Kawasan Wisata Puncak & Agrowisata Gunung Mas",
+        "category": "tourism-nature",
+        "districtKode": "32.01.25",
+        "districtSlug": "cisarua",
+        "districtName": "Cisarua",
+        "zona": "Selatan",
+        "featured": true,
+        "imageUrl": "/images/puncak.jpg",
+        "elevationApproxM": 1120,
+        "description": "Koridor dataran tinggi Puncak dengan hamparan perkebunan teh Gunung Mas, udara pegunungan sejuk, dan akses menuju Telaga Warna.",
+        "tags": [
+          "Puncak",
+          "Kebun Teh",
+          "Dataran Tinggi",
+          "Agrowisata"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lm-taman-safari",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9504,
+          -6.7153
+        ]
+      },
+      "properties": {
+        "id": "lm-taman-safari",
+        "slug": "taman-safari-indonesia-bogor",
+        "name": "Taman Safari Indonesia Bogor",
+        "category": "conservation",
+        "districtKode": "32.01.25",
+        "districtSlug": "cisarua",
+        "districtName": "Cisarua",
+        "zona": "Selatan",
+        "featured": true,
+        "elevationApproxM": 1045,
+        "description": "Lembaga konservasi satwa kelas dunia di lereng Gunung Gede Pangrango, destinasi wisata edukasi utama Bogor Selatan.",
+        "tags": [
+          "Konservasi",
+          "Satwa",
+          "Puncak",
+          "Wisata Keluarga"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lm-masjid-baitul-faizin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8295,
+          -6.4805
+        ]
+      },
+      "properties": {
+        "id": "lm-masjid-baitul-faizin",
+        "slug": "masjid-agung-baitul-faizin-kompleks-pemkab-bogor",
+        "name": "Masjid Agung Baitul Faizin & Kompleks Pemkab Bogor",
+        "category": "heritage-culture",
+        "districtKode": "32.01.01",
+        "districtSlug": "cibinong",
+        "districtName": "Cibinong",
+        "zona": "Tengah",
+        "featured": false,
+        "elevationApproxM": 132,
+        "description": "Pusat pemerintahan Kabupaten Bogor dan masjid agung kebanggaan masyarakat di jalur Tegar Beriman, Cibinong.",
+        "tags": [
+          "Pemerintahan",
+          "Masjid Agung",
+          "Tegar Beriman"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lm-situ-cikaret",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8473,
+          -6.4694
+        ]
+      },
+      "properties": {
+        "id": "lm-situ-cikaret",
+        "slug": "situ-cikaret",
+        "name": "Situ Cikaret",
+        "category": "tourism-nature",
+        "districtKode": "32.01.01",
+        "districtSlug": "cibinong",
+        "districtName": "Cibinong",
+        "zona": "Tengah",
+        "featured": false,
+        "elevationApproxM": 125,
+        "description": "Danau resapan dan ruang terbuka hijau rekreasi warga di tengah kawasan perkotaan Cibinong.",
+        "tags": [
+          "Situ",
+          "Ruang Terbuka Hijau",
+          "Rekreasi"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lm-gunung-pancar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9016,
+          -6.5809
+        ]
+      },
+      "properties": {
+        "id": "lm-gunung-pancar",
+        "slug": "taman-wisata-alam-gunung-pancar",
+        "name": "Taman Wisata Alam Gunung Pancar",
+        "category": "tourism-nature",
+        "districtKode": "32.01.05",
+        "districtSlug": "babakan-madang",
+        "districtName": "Babakan Madang",
+        "zona": "Tengah",
+        "featured": false,
+        "elevationApproxM": 520,
+        "description": "Hutan pinus, pemandian air panas alami, dan area berkemah favorit di timur kawasan Sentul.",
+        "tags": [
+          "Hutan Pinus",
+          "Air Panas",
+          "Bumi Perkemahan"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lm-ipb-dramaga",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7263,
+          -6.5594
+        ]
+      },
+      "properties": {
+        "id": "lm-ipb-dramaga",
+        "slug": "kampus-ipb-university-dramaga",
+        "name": "Kampus IPB University Dramaga",
+        "category": "education",
+        "districtKode": "32.01.30",
+        "districtSlug": "dramaga",
+        "districtName": "Dramaga",
+        "zona": "Barat",
+        "featured": true,
+        "elevationApproxM": 195,
+        "description": "Kampus utama Institut Pertanian Bogor yang menjadi pusat riset pertanian tropika, inovasi pangan, dan ekosistem akademik Bogor Barat.",
+        "tags": [
+          "Universitas",
+          "Riset Pertanian",
+          "Pendidikan"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lm-mekarsari",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9852,
+          -6.4125
+        ]
+      },
+      "properties": {
+        "id": "lm-mekarsari",
+        "slug": "taman-buah-mekarsari",
+        "name": "Taman Buah Mekarsari",
+        "category": "tourism-nature",
+        "districtKode": "32.01.07",
+        "districtSlug": "cileungsi",
+        "districtName": "Cileungsi",
+        "zona": "Timur",
+        "featured": true,
+        "elevationApproxM": 76,
+        "description": "Salah satu pusat pelestarian keanekaragaman hayati buah-buahan tropika terbesar di dunia sekaligus destinasi agrowisata Bogor Timur.",
+        "tags": [
+          "Agrowisata",
+          "Buah Tropika",
+          "Bogor Timur"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lm-kawah-ratu-tnghs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6788,
+          -6.6979
+        ]
+      },
+      "properties": {
+        "id": "lm-kawah-ratu-tnghs",
+        "slug": "gerbang-tnghs-wisata-gunung-bunder",
+        "name": "Gerbang TNGHS & Wisata Gunung Bunder",
+        "category": "conservation",
+        "districtKode": "32.01.17",
+        "districtSlug": "pamijahan",
+        "districtName": "Pamijahan",
+        "zona": "Barat",
+        "featured": false,
+        "elevationApproxM": 940,
+        "description": "Pintu gerbang Taman Nasional Gunung Halimun Salak menuju Kawah Ratu, Curug Cikuluwung, dan wisata alam lereng Gunung Salak.",
+        "tags": [
+          "TNGHS",
+          "Kawah Ratu",
+          "Air Terjun",
+          "Gunung Salak"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lm-puncak-dua-sukamakmur",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.0014,
+          -6.6425
+        ]
+      },
+      "properties": {
+        "id": "lm-puncak-dua-sukamakmur",
+        "slug": "jalur-wisata-puncak-dua-curug-ciherang",
+        "name": "Jalur Wisata Puncak Dua & Curug Ciherang",
+        "category": "tourism-nature",
+        "districtKode": "32.01.09",
+        "districtSlug": "sukamakmur",
+        "districtName": "Sukamakmur",
+        "zona": "Timur",
+        "featured": false,
+        "elevationApproxM": 980,
+        "description": "Koridor wisata pegunungan di kecamatan terluas Kabupaten Bogor dengan air terjun bertingkat dan panorama lembah.",
+        "tags": [
+          "Puncak Dua",
+          "Curug Ciherang",
+          "Kecamatan Terluas"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lm-penangkaran-rusa-jonggol",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.0604,
+          -6.4622
+        ]
+      },
+      "properties": {
+        "id": "lm-penangkaran-rusa-jonggol",
+        "slug": "alun-alun-jonggol-penangkaran-rusa-cariu-jonggol",
+        "name": "Alun-alun Jonggol & Penangkaran Rusa Cariu-Jonggol",
+        "category": "conservation",
+        "districtKode": "32.01.06",
+        "districtSlug": "jonggol",
+        "districtName": "Jonggol",
+        "zona": "Timur",
+        "featured": false,
+        "elevationApproxM": 112,
+        "description": "Titik pusat pengembangan Bogor Timur dengan kawasan alun-alun dan akses wisata penangkaran rusa.",
+        "tags": [
+          "Bogor Timur",
+          "Alun-alun",
+          "Agrowisata"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lm-pura-jagatkartta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7377,
+          -6.6701
+        ]
+      },
+      "properties": {
+        "id": "lm-pura-jagatkartta",
+        "slug": "pura-parahyangan-agung-jagatkartta",
+        "name": "Pura Parahyangan Agung Jagatkartta",
+        "category": "heritage-culture",
+        "districtKode": "32.01.31",
+        "districtSlug": "tamansari",
+        "districtName": "Tamansari",
+        "zona": "Selatan",
+        "featured": false,
+        "elevationApproxM": 710,
+        "description": "Pura Hindu terbesar di Jawa Barat yang berdiri khidmat di kaki Gunung Salak dekat kawasan wisata Curug Nangka.",
+        "tags": [
+          "Budaya",
+          "Gunung Salak",
+          "Curug Nangka"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lm-rsud-leuwiliang",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6316,
+          -6.5712
+        ]
+      },
+      "properties": {
+        "id": "lm-rsud-leuwiliang",
+        "slug": "rsud-leuwiliang-pasar-induk-bogor-barat",
+        "name": "RSUD Leuwiliang & Pasar Induk Bogor Barat",
+        "category": "health-public",
+        "districtKode": "32.01.14",
+        "districtSlug": "leuwiliang",
+        "districtName": "Leuwiliang",
+        "zona": "Barat",
+        "featured": false,
+        "elevationApproxM": 182,
+        "description": "Simpul layanan kesehatan rujukan dan pusat distribusi perekonomian masyarakat wilayah Bogor Barat.",
+        "tags": [
+          "RSUD",
+          "Layanan Publik",
+          "Pusat Ekonomi Barat"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lm-gunung-kapur-ciampea",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6939,
+          -6.5579
+        ]
+      },
+      "properties": {
+        "id": "lm-gunung-kapur-ciampea",
+        "slug": "tebing-karst-gunung-kapur-ciampea",
+        "name": "Tebing Karst Gunung Kapur Ciampea",
+        "category": "tourism-nature",
+        "districtKode": "32.01.15",
+        "districtSlug": "ciampea",
+        "districtName": "Ciampea",
+        "zona": "Barat",
+        "featured": false,
+        "elevationApproxM": 340,
+        "description": "Formasi batuan kapur ikonik untuk wisata panjat tebing dan panorama lanskap Bogor Barat.",
+        "tags": [
+          "Panjat Tebing",
+          "Karst",
+          "Geowisata"
+        ]
+      }
+    }
+  ]
+}

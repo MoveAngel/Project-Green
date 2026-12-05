@@ -1,0 +1,136 @@
+/* Cartographic chrome overrides (DESIGN_SYSTEM.md §4, §7). Leaflet's default white popup/tooltip chrome is replaced. */
+
+.leaflet-container {
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  background: rgb(var(--sunken));
+  color: rgb(var(--ink-1));
+}
+.leaflet-container a { color: rgb(var(--accent)); }
+
+/* Hover tooltip (§4.2) */
+.leaflet-tooltip.map-tooltip {
+  background: rgb(var(--surface));
+  border: 1px solid var(--hairline-strong);
+  border-radius: 8px;
+  box-shadow: var(--elev-float);
+  padding: 8px 12px;
+  color: rgb(var(--ink-1));
+  white-space: nowrap;
+  transition: opacity var(--dur-pop) var(--ease);
+}
+.leaflet-tooltip.map-tooltip::before { display: none; }
+.map-tooltip .tt-name { font-size: 14px; line-height: 20px; font-weight: 500; }
+.map-tooltip .tt-meta { font-size: 12px; line-height: 16px; letter-spacing: 0.01em; color: rgb(var(--ink-3)); }
+
+/* Attribution (§4): visible, Plex 11/16, ink-2 on opaque surface */
+.leaflet-control-attribution.leaflet-control {
+  font-size: 11px;
+  line-height: 16px;
+  color: rgb(var(--ink-2));
+  background: rgb(var(--surface));
+  border: 1px solid var(--hairline);
+  border-radius: 4px;
+  padding: 2px 8px;
+  margin: 0;
+}
+.leaflet-control-attribution a { color: rgb(var(--ink-2)); text-decoration: underline; text-underline-offset: 2px; }
+.leaflet-control-attribution .leaflet-attribution-flag { display: none !important; }
+
+/* Main map: attribution sits right above the coordinate readout and shifts with the inspector */
+.map-shell .leaflet-bottom.leaflet-right {
+  margin: 0 16px 56px 0;
+  transition: transform var(--dur-sheet) var(--ease);
+}
+.map-shell.drawer-open .leaflet-bottom.leaflet-right { transform: translateX(-376px); }
+@media (max-width: 1023.98px) {
+  .map-shell .leaflet-bottom.leaflet-right { margin: 0 64px 120px 12px; }
+  .map-shell.drawer-open .leaflet-bottom.leaflet-right { transform: none; }
+}
+.minimap .leaflet-bottom.leaflet-right { margin: 0 0 0 0; }
+
+/* Keyboard focus on district polygons: outline is drawn by the hover style swap */
+.leaflet-interactive:focus { outline: none; }
+
+/* District labels (zoom ≥ 11). Text halos are legibility, the only text-shadow allowed (§4). */
+.district-label {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  white-space: nowrap;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  position: absolute;
+}
+.district-label.tone-dark { color: #FFFFFF; text-shadow: 0 0 2px #000, 0 0 4px rgb(0 0 0 / 0.6); }
+.district-label.tone-light { color: rgb(var(--ink-1)); text-shadow: 0 0 2px #FFF, 0 0 4px #FFF; }
+.district-label.is-hidden { visibility: hidden; }
+.label-icon { background: none; border: 0; }
+
+/* Custom markers (§4.1). All divIcon HTML, no default pin. */
+.mk { background: none; border: 0; }
+.mk-hit { position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; transform: translate(-50%, -50%); }
+
+.mk-crosshair { position: absolute; left: 50%; top: 50%; width: 32px; height: 32px; transform: translate(-50%, -50%); pointer-events: none; }
+
+.mk-dot {
+  position: absolute; left: 50%; top: 50%;
+  width: 16px; height: 16px; transform: translate(-50%, -50%);
+  border-radius: 9999px;
+  background: rgb(var(--accent));
+  border: 2px solid rgb(var(--surface));
+}
+.mk-dot.is-probe { background: rgb(var(--ink-1)); }
+.mk-chip {
+  position: absolute; left: 16px; top: 50%; transform: translateY(-50%);
+  display: inline-flex; align-items: center; gap: 4px;
+  max-width: 24ch;
+  background: rgb(var(--surface));
+  border: 1px solid var(--hairline-strong);
+  border-radius: 4px;
+  padding: 2px 4px 2px 8px;
+  font-size: 12px; line-height: 16px; font-weight: 500;
+  color: rgb(var(--ink-1));
+  white-space: nowrap;
+}
+.mk-chip .mk-chip-label { overflow: hidden; text-overflow: ellipsis; }
+.mk-chip button {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 20px; height: 20px; border: 0; border-radius: 4px;
+  background: transparent; color: rgb(var(--ink-2)); cursor: pointer; padding: 0;
+}
+.mk-chip button:hover { background: rgb(var(--raised)); color: rgb(var(--ink-1)); }
+
+.mk-landmark {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: 24px; height: 24px;
+  display: flex; align-items: center; justify-content: center;
+  background: rgb(var(--surface));
+  border: 1px solid var(--hairline-strong);
+  border-radius: 8px;
+  color: rgb(var(--ink-2));
+}
+.mk-landmark.is-active { border-color: rgb(var(--accent)); color: rgb(var(--accent)); }
+
+/* Mini-map keeps attribution compact but legible */
+.minimap .leaflet-control-attribution.leaflet-control { border-radius: 4px 0 0 0; border-width: 1px 0 0 1px; }
+
+/* Floating panel layout on /peta (§7.1): transform-only shifts, 320ms */
+.transition-panel { transition-property: transform, opacity; transition-duration: var(--dur-sheet); transition-timing-function: var(--ease); }
+.legend-anchor { left: 352px; }
+.legend-anchor.is-shifted { transform: translateX(-336px); }
+.shift-drawer { transform: translateX(-376px); }
+.sidebar-collapsed { transform: translateX(calc(-100% - 16px)); opacity: 0; }
+.drawer-hidden { transform: translateX(24px); opacity: 0; }
+.sidebar-list { max-height: calc((100dvh - var(--nav-h) - 32px) * 0.4); }
+.sheet-panel { transition-property: transform; transition-duration: var(--dur-sheet); transition-timing-function: var(--ease); touch-action: none; }
+.sheet-panel.is-dragging { transition: none; }
+.hint-anchor { left: 50%; transform: translateX(-50%); }
+.enter-drawer { animation: enter-drawer var(--dur-sheet) var(--ease) both; }
+@keyframes enter-drawer {
+  from { opacity: 0; transform: translateX(24px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+/* The static graticule shows through until tiles arrive */
+.map-shell .leaflet-container { background: transparent; }

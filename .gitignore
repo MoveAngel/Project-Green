@@ -1,0 +1,27 @@
+# Documentation — ignore all markdown files except README.md
+*.md
+!README.md
+
+# Dependencies
+node_modules/
+
+# Environment variables (keep template tracked)
+.env
+.env.*
+!.env.example
+
+# Legacy read-only reference site
+webgis/
+
+# Build outputs & Vercel metadata
+dist/
+.vercel/
+*.tsbuildinfo
+
+# Logs, tests & OS artifacts
+*.log
+npm-debug.log*
+coverage/
+playwright-report/
+test-results/
+.DS_Store

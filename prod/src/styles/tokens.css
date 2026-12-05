@@ -1,0 +1,61 @@
+/* frontend/src/styles/tokens.css — Warm-paper topographic atlas (DESIGN_SYSTEM.md §3.9, verbatim) */
+:root {
+  /* neutrals, as space-separated channels so Tailwind can add alpha */
+  --canvas: 246 244 238;
+  --surface: 253 251 247;
+  --raised: 239 235 226;
+  --sunken: 231 226 214;
+  --ink-1: 31 27 22;
+  --ink-2: 94 85 74;
+  --ink-3: 111 102 90;
+  --control-border: 143 134 119;
+
+  --accent: 31 107 69;
+  --accent-hover: 22 79 51;
+  --accent-tint: 229 238 230;
+  --ochre: 224 176 64;
+  --ochre-ink: 122 87 16;
+  --positive: 21 128 61;
+  --negative: 180 35 24;
+
+  --hairline: rgb(var(--ink-1) / 0.10);
+  --hairline-strong: rgb(var(--ink-1) / 0.18);
+
+  /* data viz */
+  --zone-barat: 42 127 158;
+  --zone-timur: 184 114 26;
+  --zone-selatan: 91 140 58;
+  --zone-tengah: 165 72 58;
+  --zone-utara: 122 128 138;
+  --seq-1: 233 239 217;
+  --seq-2: 195 217 166;
+  --seq-3: 134 184 127;
+  --seq-4: 63 138 94;
+  --seq-5: 30 94 66;
+  --chart-neutral: 185 178 164;
+  --chart-grid: 228 223 211;
+
+  /* layout */
+  --nav-h: 64px;
+  --sidebar-w: 320px;
+  --drawer-w: 360px;
+  --plate-max: 480px;
+
+  /* elevation (neutral only) */
+  --elev-float: 0 8px 24px rgb(31 27 22 / 0.06);
+  --elev-map: 0 2px 4px rgb(0 0 0 / 0.12), 0 8px 24px rgb(0 0 0 / 0.18);
+
+  /* motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;     /* hover, press, toggle */
+  --dur-pop: 200ms;      /* menus, tooltips, popovers */
+  --dur-sheet: 320ms;    /* drawers, sheets, layout, crossfades */
+}
+
+html { font-family: 'IBM Plex Sans', system-ui, sans-serif; color: rgb(var(--ink-1)); background: rgb(var(--canvas)); }
+body { font-variant-numeric: tabular-nums; font-size: 14px; line-height: 20px; -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 2px; }
+.on-map :focus-visible { box-shadow: 0 0 0 2px rgb(var(--surface)); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation: none !important; scroll-behavior: auto !important; }
+}
